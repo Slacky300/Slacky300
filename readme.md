@@ -1,47 +1,40 @@
-# Khan Rehman's GitHub Profile
+# Hi, I'm Rehman 👋
 
+I'm a full-stack developer, and I like building the tools that other developers' code runs on.
 
-<div align="center"  style="padding: 20px;">
-  <img src="https://res.cloudinary.com/dvql0vhcn/image/upload/v1723047193/qifxaheasne02xwcxlw0.png" alt="Profile Header" width="100%" />
-</div>
+<a href="https://distly.in"><img src="assets/build-log.svg" width="100%" alt="An animated build log: deploy rehman-khan, install TypeScript, React, Next.js, Node.js, Postgres, Redis, Docker and AWS, build Distly, remove one Kubernetes cluster, live at distly.in"></a>
 
-<div align="center">
-  <!--<span><img src="https://profile-counter.glitch.me/Slacky300/count.svg?" alt="Visitor Count" /></span>-->
-</div>
+## What I'm building: Distly
 
-## <p style="padding: 0px;">About Me 👾</p>
+[Distly](https://distly.in) puts static sites online from GitHub. Pick a repo, click deploy, watch the build live, and get your own link.
 
-<div style="padding: 20px;">
-I'm a full-stack developer with expertise in the MERN stack (MongoDB, Express.js, React, Node.js). 💻 I have extensive experience working in Linux-based environments, including DigitalOcean, AWS, and Azure. 🌐 I excel in solving complex problems and enjoy exploring and contributing to various open-source projects. 🔧 My passion lies in developing robust web applications and leveraging cloud platforms to deliver scalable and efficient solutions. 🚀
-</div>
+```mermaid
+flowchart LR
+    A[GitHub repo] --> B[Temporary container<br/>on AWS Fargate]
+    B -- live logs --> C[Dashboard]
+    B -- built files --> D[(Private S3 bucket)]
+    D --> E[CloudFront]
+    E --> F[your-name.distly.in]
+```
 
-## <p>My Skill Set</p>
+- **Each build gets its own container**, which is thrown away afterwards, because the code it runs belongs to someone else.
+- **Going back is quick.** Older versions are kept, so a bad deploy doesn't need a rebuild.
+- **It's a rewrite.** The first version was my final-year project and ran on Kubernetes. That meant looking after a cluster even when nobody was building anything.
 
-<div align="center"  style="padding: 20px;">
- 
-  <a href="https://www.mongodb.com/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>
-  <a href="https://www.postgresql.org/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" /></a>
-  <a href="https://nodejs.org/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>
-  <a href="https://www.linux.org/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>
-  <a href="https://www.docker.com/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>
-  <a href="https://github.com/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>
-  <a href="https://aws.amazon.com/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" /></a>
-  <a href="https://azure.microsoft.com/en-in/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/microsoft_azure-icon.svg" alt="Azure" height="50" /></a>
-  <a href="https://www.nginx.com/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="50" /></a>
-  <a href="https://www.cplusplus.com/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" height="50" /></a>
-  <a href="https://www.python.org/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>
-  <a href="https://www.javascript.com/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>
-  <a href="https://reactjs.org/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>
-  <a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>
-  <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>
-  <a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>
-  <a href="https://www.tailwindcss.com/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg" alt="Tailwind CSS" height="50" /></a>
-</div>
+**Want to try it?** It's free and invite-only. Message me on Discord (`rehman_khan_300`) with your GitHub username.
 
-## <p>GitHub Stats</p>
+## Other things I've made
 
-<div align="center" >
-  <img style="margin: 50px" src="https://streak-stats.demolab.com?user=Slacky300&locale=en&mode=daily&theme=dracula&hide_border=true&border_radius=5" alt="GitHub Streak" />
-  <img  style="margin-bottom: 50px" src="https://github-readme-stats.vercel.app/api?username=Slacky300&show_icons=true&count_private=true&hide_border=true&theme=dracula" alt="GitHub Stats" />
-</div>
+| Project | What it does | Built with |
+|---|---|---|
+| [StreamVault](https://github.com/Slacky300/StreamVault) | Downloads whole S3 folders as a ZIP by streaming them, so memory use stays low. Tested with 50 GB+ | TypeScript, Redis, S3 |
+| [RealTimeEdify](https://github.com/Slacky300/REAL_TIME_EDIFY) | A document editor where several people type at once and see who's online | React, Node.js, Socket.IO, MongoDB |
+| [Node Natter](https://github.com/Slacky300/NODE_NATTER) | Chat rooms with typing indicators and join/leave notices | React, Node.js, Socket.IO, MongoDB |
+| [SafeSiren](https://github.com/Slacky300/WomenSafetyHackathonApp) | A hackathon app for sending distress signals and reporting incidents | JavaScript |
+
+## What I work with
+
+**Languages:** TypeScript, JavaScript, Python, SQL, C++<br>
+**Web:** React, Next.js, Node.js, Express, Socket.IO, Tailwind CSS<br>
+**Data:** PostgreSQL, Prisma, MongoDB, Redis<br>
+**Cloud:** AWS, Docker, Kubernetes, GitHub Actions, Linux, Nginx
