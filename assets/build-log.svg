@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 292" role="img" aria-labelledby="t"><title id="t">A build log that deploys Rehman Khan and ends with Distly live at distly.in</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 222" role="img" aria-labelledby="t"><title id="t">A build log that deploys Rehman Khan and ends with Distly live at distly.in</title>
 <style>text{font:16px ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace}.l{animation:a .01s both}.c{animation:b 1s steps(1) 4.6s 12 both}@keyframes a{from{opacity:0}to{opacity:1}}@keyframes b{0%{opacity:1}50%{opacity:0}100%{opacity:1}}@media(prefers-reduced-motion:reduce){.l,.c{animation:none}}</style>
-<rect x=".5" y=".5" width="639" height="291" rx="10" fill="#18181b" stroke="#3f3f46"/>
-<g class="l" style="animation-delay:0.2s"><text x="28" y="46" fill="#4ade80">$</text><text x="48" y="46" fill="#fafafa">deploy rehman-khan</text></g>
-<g class="l" style="animation-delay:1s"><text x="28" y="81" fill="#a1a1aa">Cloning</text><text x="150" y="81" fill="#d4d4d8">github.com/Slacky300</text></g>
-<g class="l" style="animation-delay:1.6s"><text x="28" y="116" fill="#a1a1aa">Installing</text><text x="150" y="116" fill="#d4d4d8">typescript, react, next.js, node.js</text></g>
-<g class="l" style="animation-delay:2.2s"><text x="28" y="151" fill="#a1a1aa">Installing</text><text x="150" y="151" fill="#d4d4d8">postgres, redis, docker, aws</text></g>
-<g class="l" style="animation-delay:2.8s"><text x="28" y="186" fill="#a1a1aa">Building</text><text x="150" y="186" fill="#d4d4d8">distly, static sites online from GitHub</text></g>
-<g class="l" style="animation-delay:3.6s"><text x="28" y="221" fill="#a1a1aa">Removing</text><text x="150" y="221" fill="#d4d4d8">1 kubernetes cluster (nobody misses it)</text></g>
-<g class="l" style="animation-delay:4.4s"><text x="28" y="256" fill="#4ade80">Live</text><text x="150" y="256" fill="#4ade80">https://distly.in</text></g>
-<rect class="c" x="322" y="242" width="9" height="18" fill="#fafafa"/></svg>
+<rect x=".5" y=".5" width="639" height="221" rx="10" fill="#18181b" stroke="#3f3f46"/>
+<g class="l" style="animation-delay:0.2s"><text x="28" y="36" fill="#4ade80">$</text><text x="48" y="36" fill="#fafafa">deploy rehman-khan</text></g>
+<g class="l" style="animation-delay:1s"><text x="28" y="63" fill="#a1a1aa">Cloning</text><text x="150" y="63" fill="#d4d4d8">github.com/Slacky300</text></g>
+<g class="l" style="animation-delay:1.6s"><text x="28" y="90" fill="#a1a1aa">Installing</text><text x="150" y="90" fill="#d4d4d8">typescript, react, next.js, node.js</text></g>
+<g class="l" style="animation-delay:2.2s"><text x="28" y="117" fill="#a1a1aa">Installing</text><text x="150" y="117" fill="#d4d4d8">postgres, redis, docker, aws</text></g>
+<g class="l" style="animation-delay:2.8s"><text x="28" y="144" fill="#a1a1aa">Building</text><text x="150" y="144" fill="#d4d4d8">distly, static sites online from GitHub</text></g>
+<g class="l" style="animation-delay:3.6s"><text x="28" y="171" fill="#a1a1aa">Removing</text><text x="150" y="171" fill="#d4d4d8">1 kubernetes cluster (nobody misses it)</text></g>
+<g class="l" style="animation-delay:4.4s"><text x="28" y="198" fill="#4ade80">Live</text><text x="150" y="198" fill="#4ade80">https://distly.in</text></g>
+<rect class="c" x="322" y="184" width="9" height="18" fill="#fafafa"/></svg>

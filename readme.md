@@ -2,7 +2,7 @@
 
 I'm a full-stack developer, and I like building the tools that other developers' code runs on.
 
-<a href="https://distly.in"><img src="assets/build-log.svg" width="100%" alt="An animated build log: deploy rehman-khan, install TypeScript, React, Next.js, Node.js, Postgres, Redis, Docker and AWS, build Distly, remove one Kubernetes cluster, live at distly.in"></a>
+<a href="https://distly.in"><img src="assets/build-log.svg" width="480" alt="An animated build log: deploy rehman-khan, install TypeScript, React, Next.js, Node.js, Postgres, Redis, Docker and AWS, build Distly, remove one Kubernetes cluster, live at distly.in"></a>
 
 ## What I'm building: Distly
 
@@ -26,7 +26,7 @@ flowchart TB
 
 | Project | What it does | Built with |
 |---|---|---|
-| [StreamVault](https://github.com/Slacky300/StreamVault) | Downloads whole S3 folders as a ZIP by streaming them, so memory use stays low. Tested with 50 GB+ | TypeScript, Redis, S3 |
+| [StreamVault](https://github.com/Slacky300/StreamVault) | Downloads whole S3 folders as a ZIP by streaming them, so memory use stays low. Tested with a 50 GB+ folder on a server with only a 30 GB disk | TypeScript, Redis, S3 |
 | [RealTimeEdify](https://github.com/Slacky300/REAL_TIME_EDIFY) | A document editor where several people type at once and see who's online | React, Node.js, Socket.IO, MongoDB |
 | [Node Natter](https://github.com/Slacky300/NODE_NATTER) | Chat rooms with typing indicators and join/leave notices | React, Node.js, Socket.IO, MongoDB |
 | [SafeSiren](https://github.com/Slacky300/WomenSafetyHackathonApp) | A hackathon app for sending distress signals and reporting incidents | JavaScript |
