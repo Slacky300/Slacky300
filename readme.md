@@ -9,12 +9,11 @@ I'm a full-stack developer, and I like building the tools that other developers'
 [Distly](https://distly.in) puts static sites online from GitHub. Pick a repo, click deploy, watch the build live, and get your own link.
 
 ```mermaid
-flowchart LR
-    A[GitHub repo] --> B[Temporary container<br/>on AWS Fargate]
+flowchart TB
+    A[Your GitHub repo] --> B[Temporary container on AWS Fargate]
     B -- live logs --> C[Dashboard]
-    B -- built files --> D[(Private S3 bucket)]
-    D --> E[CloudFront]
-    E --> F[your-name.distly.in]
+    B -- built files --> D[Private S3 bucket + CloudFront]
+    D --> E[your-name.distly.in]
 ```
 
 - **Each build gets its own container**, which is thrown away afterwards, because the code it runs belongs to someone else.
